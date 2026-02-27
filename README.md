@@ -16,7 +16,7 @@ Represents an example data backing. This particular prefill contains visual cost
 - Training history
 - Dietary history
 
-> ℹ️ Nutrionional clues need to be/stay normalized prior to processing: For more details: [data_source](http://google.com)
+> ℹ️ Nutrionional clues need to be/stay normalized prior to processing: For more details: [data_source](https://github.com/projectwholefoods/data_source)
 
 Future releases are expected to include full range of usable clues. Due to the extensible nature of the project, additional clues are welcome and community-driven contribution proudly encouraged.
 
@@ -24,9 +24,9 @@ Future releases are expected to include full range of usable clues. Due to the e
 
 ## Additional resources
 
-- For the actual data sources including all the `foods` related information seek templates in this repo: [data_source](http://google.com)
-- For the technical request structure as well as the `POST` structure, please refer to following repo: [research-public](http://google.com)
-- For a recommended contextual input example (version `1.0`: textual prompts and files structure) visit: [wholefoods-public](http://google.com)
+- For the actual data sources including all the `foods` related information seek templates in this repo: [data_source](https://github.com/projectwholefoods/data_source)
+- For the technical request structure as well as the `POST` structure, please refer to following repo: [research-public](https://github.com/projectwholefoods/research-public)
+- For a recommended contextual input example (version `1.0`: textual prompts and files structure) visit: [wholefoods](https://github.com/projectwholefoods/wholefoods)
 
 ## Footnotes
 >
